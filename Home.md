@@ -9,7 +9,7 @@ For example:
     where { ?subject a ?object } limit 25
 
     select ?wkt
-    where { ?feature a \[\[ data featureType \]\] }
+    where { ?feature a [[ data featureType ]] }
  
 After submitting the first query, a dropdown menu is filled with the featureType data.  
 When a feature type is selected from the dropdown menu, it is inserted into \[\[ data featureType \]\].  
