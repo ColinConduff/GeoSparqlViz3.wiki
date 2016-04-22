@@ -4,6 +4,7 @@ The following is used to create a dropdown menu that is populated by data from a
 \[\[ data \<insert name of data\> \]\]
 
 For example:
+
     select distinct ?featureType
     where { ?subject a ?object } limit 25
 
