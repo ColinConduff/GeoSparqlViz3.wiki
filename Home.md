@@ -1,7 +1,7 @@
 Welcome to the GeoSparqlViz3 wiki!
 
 The following is used to create a dropdown menu that is populated by data from a response from a previous query
-\[\[ data <insert name of data> \]\]
+\[\[ data \<insert name of data\> \]\]
 
 For example:
     select distinct ?featureType
