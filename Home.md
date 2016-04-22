@@ -21,13 +21,19 @@ When the second query is submitted, it will look something like this:
 Other available bracket statements include:  
 
 \[\[ dropdown \<insert options separated by spaces\> \]\]  
+
 For example:  \[\[ dropdown intersection union difference \]\]
+
 Which creates a dropdown menu that is filled with the options intersection, union, and difference.
 
 \[\[ text \<placeholder\> \]\]
+
 For example:  \[\[ text Hello \]\]
+
 Which creates a text field with the placeholder text "Hello".
+
 This can be useful for inserting a filter term into sparql queries.  
 
 \[\[ radio <insert options separated by spaces> \]\]
+
 which creates radio buttons with their associated options next to them.  
