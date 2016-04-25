@@ -9,7 +9,7 @@ add bracket statements, like the following:
  * \[\[ text \<placeholder\> \]\]
    * Creates a text box 
 
- * \[\[ radio <insert options separated by spaces> \]\]
+ * \[\[ radio \<insert options separated by spaces\> \]\]
    * Creates radio buttons for different options
 
 These UI elements can be used to expand the functionality of a chain of queries.  Instead, of writing 
