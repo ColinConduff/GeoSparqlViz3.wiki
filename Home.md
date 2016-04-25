@@ -1,38 +1,34 @@
 
-The following is used to create a dropdown menu that is populated by data from a response from a previous query
-\[\[ data \<insert name of data\> \]\]
+# 1. Register and Log in 
 
-For example:
+# 2. Create a Sparql Endpoint
+    * Click the "Sparql Endpoints" link at the top of the page
+    * Click the "New Sparql Endpoint" button
+    * Enter in a description of the endpoint under "Name" 
+    * Enter in a valid sparql endpoint under "Endpoint"
+        * For example, http://usgs-ybother.srv.mst.edu/fuseki/NHD/query
+    * Click the "Submit" button 
 
-    select distinct ?featureType
-    where { ?subject a ?object } limit 25
+# 3. Create a Sparql Query 
+    * Click the "Sparql Queries" link at the top of the page
+    * Click the "New Sparql Query" button
+    * Enter in a description of the query under "Name"
+    * Enter in the query under "Query
+        * Comments, like "# this is a comment", are currently not allowed 
+        * If your query returns Well-Known Text (wkt) data and you would like to make a map layer with that data
+          call the variable ?wkt in the query's "select" clause.
+            * For example, SELECT DISTINCT ?wkt WHERE { ... } 
+    * Under "Sparql Endpoint", select one of the sparql endpoints that you have created
+        * Currently only your sparql endpoints will appear in this listed 
+    * Click the "Submit" button 
 
-    select ?wkt
-    where { ?feature a [[ data featureType ]] }
- 
-After submitting the first query, a dropdown menu is filled with the featureType data.  
-When a feature type is selected from the dropdown menu, it is inserted into \[\[ data featureType \]\].  
-When the second query is submitted, it will look something like this:  
-
-    select ?wkt
-    where { ?feature a <http://cegis.usgs.gov/rdf/trans#airportPoint> }
-
-Other available bracket statements include:  
-
-\[\[ dropdown \<insert options separated by spaces\> \]\]  
-
-For example:  \[\[ dropdown intersection union difference \]\]
-
-Which creates a dropdown menu that is filled with the options intersection, union, and difference.
-
-\[\[ text \<placeholder\> \]\]
-
-For example:  \[\[ text Hello \]\]
-
-Which creates a text field with the placeholder text "Hello".
-
-This can be useful for inserting a filter term into sparql queries.  
-
-\[\[ radio <insert options separated by spaces> \]\]
-
-which creates radio buttons with their associated options next to them.  
+# 4. Visualize the Sparql Query
+    * On the "Browse Sparql Queries" page
+    * Click the "Visualize" button next to the sparql query that you created
+    * Click the "Submit Query" button
+      * A new tab with the name of your query should appear next to the map tab (above the map)
+    * Click the tab
+      * The data generated from your query should appear in a table
+      * The headings of each column correspond to the variable in the query's select clause (e.g. SELECT ?featureType)
+    * Click the black box under the name of the query to view the query
+    
