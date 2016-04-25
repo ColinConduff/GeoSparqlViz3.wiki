@@ -1,7 +1,7 @@
+# How To: Create and Visualize A Query
+## 1. Register and Log in 
 
-# 1. Register and Log in 
-
-# 2. Create a Sparql Endpoint
+## 2. Create a Sparql Endpoint
     * Click the "Sparql Endpoints" link at the top of the page
     
     * Click the "New Sparql Endpoint" button
@@ -13,7 +13,7 @@
     
     * Click the "Submit" button 
 
-# 3. Create a Sparql Query 
+## 3. Create a Sparql Query 
     * Click the "Sparql Queries" link at the top of the page
     
     * Click the "New Sparql Query" button
@@ -32,7 +32,7 @@
     
     * Click the "Submit" button 
 
-# 4. Visualize the Sparql Query
+## 4. Visualize the Sparql Query
     * On the "Browse Sparql Queries" page
     
     * Click the "Visualize" button next to the sparql query that you created
