@@ -1,4 +1,4 @@
-# Visualize the results of one query
+
   * Click the "Sparql Queries" link at the top of the screen
   
   * Click the "Visualize" button next to the query that you would like to visualize
