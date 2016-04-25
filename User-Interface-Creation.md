@@ -24,7 +24,7 @@ For example:
 
     select distinct ?featureType
     where { 
-      ?subject a ?featureType .
+      ?feature a ?featureType .
     } limit 25
 
     select ?feature
@@ -54,11 +54,11 @@ A real-world example:
 
     PREFIX geo: <http://www.opengis.net/ont/geosparql#>
     PREFIX geof: <http://www.opengis.net/def/function/geosparql/>
-    SELECT DISTINCT ?feature ?label 
+    SELECT DISTINCT ?wkt1 
     WHERE {
 
         # Feature 1: 
-        <http://cegis.usgs.gov/rdf/gu/Features/1480098> geo:hasGeometry ?g1 .
+        <http://cegis.usgs.gov/rdf/gu/Features/1480089> geo:hasGeometry ?g1 .
         ?g1 geo:asWKT ?wkt1 .
 
         # Feature 2: 
