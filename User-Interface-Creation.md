@@ -80,6 +80,7 @@ Which creates a text field with the placeholder text "Hello".
 This can be useful for inserting a filter term into sparql queries.  
 
 Real-world example:
+
     # Filter a list of features by name
     PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
     SELECT DISTINCT ?feature ?name 
@@ -93,6 +94,6 @@ Real-world example:
     } 
 
 ### Radio Buttons
-\[\[ radio <insert options separated by spaces> \]\]
+\[\[ radio \<insert options separated by spaces\> \]\]
 
 which creates radio buttons with their associated options next to them. 
