@@ -1,4 +1,4 @@
-# How To: Create and Visualize A Query
+
 ## 1. Register and Log in 
 
 ## 2. Create a Sparql Endpoint
