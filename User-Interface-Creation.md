@@ -1,15 +1,16 @@
 To create user interface elements, like dropdown menus, text boxes, etc., 
 add bracket statements, like the following:
+ * \[\[ data \<insert name of data\> \]\] 
+   * Creates a dropdown menu with options that are generated from previous queries
 
-   \[\[ data \<insert name of data\> \]\]                            Creates a dropdown menu with options that 
-                                                                     are generated from previous queries
+ * \[\[ dropdown \<insert options separated by spaces\> \]\]         
+   * Creates a dropdown menu with specific options to choose from
 
-   \[\[ dropdown \<insert options separated by spaces\> \]\]         Creates a dropdown menu with specific
-                                                                     options to choose from
+ * \[\[ text \<placeholder\> \]\]
+   * Creates a text box 
 
-   \[\[ text \<placeholder\> \]\]                                    Creates a text box 
-
-   \[\[ radio <insert options separated by spaces> \]\]              Creates radio buttons for different options
+ * \[\[ radio <insert options separated by spaces> \]\]
+   * Creates radio buttons for different options
 
 These UI elements can be used to expand the functionality of a chain of queries.  Instead, of writing 
 several queries where the only difference is a hard-coded feature identifier, one query with a 
