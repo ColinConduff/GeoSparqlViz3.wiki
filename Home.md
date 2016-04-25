@@ -28,7 +28,7 @@
             * For example, SELECT DISTINCT ?wkt WHERE { ... } 
     
     * Under "Sparql Endpoint", select one of the sparql endpoints that you have created
-        * Currently only your sparql endpoints will appear in this listed 
+        * Currently, only your sparql endpoints will be listed  
     
     * Click the "Submit" button 
 
