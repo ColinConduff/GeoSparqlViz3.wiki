@@ -79,6 +79,19 @@ Which creates a text field with the placeholder text "Hello".
 
 This can be useful for inserting a filter term into sparql queries.  
 
+Real-world example:
+    \# Filter a list of features by name
+    PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
+    SELECT DISTINCT ?feature ?name 
+    WHERE { 
+      \# Populate dropdown menus with options from an earlier query
+      ?feature rdf:type [[ data featureType ]] . 
+      ?feature [[ data relationship ]] ?name . 
+
+      \# Add a filter term using a text box
+      FILTER( regex(str(?name), "[[ text insertName ]]", "i" ) ) .
+    } 
+
 ### Radio Buttons
 \[\[ radio <insert options separated by spaces> \]\]
 
