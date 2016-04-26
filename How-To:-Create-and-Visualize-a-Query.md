@@ -35,7 +35,7 @@
 ## 4. Visualize the Sparql Query
     * On the "Browse Sparql Queries" page
     
-    * Click the "Visualize" button next to the sparql query that you created
+    * Click the "Visualize" button next to the sparql query that you have created
     
     * Click the "Submit Query" button
       * A new tab with the name of your query should appear next to the map tab (above the map)
