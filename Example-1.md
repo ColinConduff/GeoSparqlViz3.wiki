@@ -11,3 +11,12 @@
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenshotsGeoSparqlViz/FilterFeatureNameAndWKTbyTypeAndSearchTerm.png|alt=FilterFeatureNameAndWKTbyTypeAndSearchTerm]]
 
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenshotsGeoSparqlViz/GetAllAttributesOfOneFeature.png|alt=/GetAllAttributesOfOneFeature]]
+
+[[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/BrowseSparqlQueries.png|alt=/BrowseSparqlQueries]]
+[[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/NewSparqlQueryButton.png|alt=/NewSparqlQueryButton]]
+[[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/NewSparqlQueryPage.png|alt=/NewSparqlQueryPage]]
+[[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/GetFeatureTypesShown.png|alt=/GetFeatureTypesShown]]
+[[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/GetAllRelationshipsAvailableForFeatureTypeShown.png|alt=/GetAllRelationshipsAvailableForFeatureTypeShown]]
+[[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/FilterFeatureNameAndWKTbyTypeAndSearchTermShown.png|alt=/FilterFeatureNameAndWKTbyTypeAndSearchTermShown]]
+[[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/GetallAttributesOfOneFeatureShown.png|alt=/GetallAttributesOfOneFeatureShown]]
+
