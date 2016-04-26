@@ -22,14 +22,16 @@ The following is used to create a dropdown menu that is populated by data from a
 
 For example:
 
+    # query 1
     select distinct ?featureType
     where { 
       ?feature a ?featureType .
     } limit 25
 
+    # query 2
     select ?feature
     where { 
-      ?feature a [[ data featureType ]] .
+      ?feature a <[[ data featureType ]]> .
     }
  
 After submitting the first query, a dropdown menu is filled with the featureType data.  
