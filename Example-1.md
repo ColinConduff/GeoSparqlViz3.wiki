@@ -31,8 +31,8 @@ When a user selects a feature type from the dropdown menu, the selected feature 
 So, \<\[\[ data featureTypes \]\]\> becomes something like \<http://cegis.usgs.gov/rdf/gu#countyOrEquivalent> before the query is submitted.
 ***
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/FilterFeatureNameAndWKTbyTypeAndSearchTermShown.png|alt=/FilterFeatureNameAndWKTbyTypeAndSearchTermShown]]
-The line \[\[ text something \]\] creates a text box.  
+The line "\[\[ text insertName \]\]" creates a text box.  
 Text that is entered into the text box is inserted into the query before it is submitted  
-So, \[\[ data featureTypes \]\] becomes something like  before the query is submitted.
+So, "\[\[ text insertName \]\]" becomes something like  before the query is submitted.
 ***
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/GetallAttributesOfOneFeatureShown.png|alt=/GetallAttributesOfOneFeatureShown]]
