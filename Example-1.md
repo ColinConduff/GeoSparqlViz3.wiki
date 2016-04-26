@@ -19,6 +19,7 @@
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/NewSparqlQueryButton.png|alt=/NewSparqlQueryButton]]
 ***
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/NewSparqlQueryPage.png|alt=/NewSparqlQueryPage]]
+Note: You can add new sparql endpoints to the select box by creating one on the sparql endpoints page (/geosparql/sparql_endpoints)
 ***
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/GetFeatureTypesShown.png|alt=/GetFeatureTypesShown]]
 ***
