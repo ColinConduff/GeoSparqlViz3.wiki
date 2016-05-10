@@ -1,10 +1,7 @@
 
 ### GeoSparqlViz3 Overview
-* GeoSparqlViz3 is a web application that allows users to visualize and analyze linked geo-spatial data.   
+* GeoSparqlViz3 is a web application that allows users to visualize and analyze linked geospatial data.   
 * Users can create SPARQL queries to query linked data from any SPARQL endpoint.  
-    * SPARQL endpoints contain RDF data that are stored in triplestores.  
-    * A subset of the USGS National Hydrography Dataset is available at http://usgs-ybother.srv.mst.edu/fuseki/NHD/query
-    * A query interface for this endpoint is available at http://usgs-ybother.srv.mst.edu/fuseki/dataset.html
 * Users can visualize the linked data that is returned from SPARQL queries.  
     * If Well-Known Text (WKT) data is returned from a SPARQL query, map layers will be created on a map.
     * Otherwise, the data that is returned from a query is displayed in tabular form.
@@ -28,5 +25,7 @@
     * SPARQL is a semantic query language for databases and is able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.
 * Apache Fuseki
     * The USGS National Hydrography SPARQL endpoint was created using Apache Fuseki.
+        * A subset of the USGS National Hydrography Dataset is available at http://usgs-ybother.srv.mst.edu/fuseki/NHD/query
+        * A query interface for this endpoint is available at http://usgs-ybother.srv.mst.edu/fuseki/dataset.html
         * The GeoSparqlViz3 application can use any SPARQL endpoint.
         * This endpoint is available to every user by default.  
