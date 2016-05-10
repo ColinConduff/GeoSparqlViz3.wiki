@@ -1,3 +1,19 @@
-Welcome to the GeoSparqlViz3 wiki!
 
+### GeoSparqlViz3 Overview
+GeoSparqlViz3 is a web application that allows users to visualize and analyze linked geo-spatial data.   
+Users can create SPARQL queries to query linked data from any SPARQL endpoint.  SPARQL endpoints contain RDF data that are stored in triplestores.  
+A subset of the USGS National Hydrography Dataset is available at 
 
+### Technologies Used
+* Ruby on Rails (version 4.2)
+    * Ruby on Rails, or simply Rails, is a web application framework written in the Ruby programming language. 
+    * Rails is a model–view–controller framework, that provides default structures for a database, a web service, and web pages. 
+    * It encourages and facilitates the use of web standards such as JSON or XML for data transfer.
+* HTML, CSS and JavaScript are used for display and user interfacing.
+* Bootstrap
+    * Bootstrap is a free and open-source front-end library for creating websites and web applications. 
+        * A front end web framework is an interface for the user, unlike the server-side code which resides on the "back end" or server.
+    * It contains HTML- and CSS-based design templates for typography, forms, buttons, navigation and other interface components, as well as optional JavaScript extensions. 
+* Openlayers 3 
+    * OpenLayers is an open source JavaScript library for displaying map data in web browsers. 
+    * It provides an API for building rich web-based geographic applications.
