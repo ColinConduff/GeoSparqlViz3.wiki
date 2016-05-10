@@ -24,6 +24,7 @@
 * SPARQL Protocol and RDF Query Language
     * SPARQL is a semantic query language for databases and is able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.
 * Apache Fuseki
+    * Fuseki is an HTTP interface to RDF data. It supports SPARQL for querying.
     * The USGS National Hydrography SPARQL endpoint was created using Apache Fuseki.
         * A subset of the USGS National Hydrography Dataset is available at http://usgs-ybother.srv.mst.edu/fuseki/NHD/query
         * A query interface for this endpoint is available at http://usgs-ybother.srv.mst.edu/fuseki/dataset.html
