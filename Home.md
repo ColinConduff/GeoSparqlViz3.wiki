@@ -24,3 +24,8 @@
 * Openlayers 3 
     * OpenLayers is an open source JavaScript library for displaying map data in web browsers. 
     * It provides an API for building rich web-based geographic applications.
+* SPARQL Protocol and RDF Query Language
+    * SPARQL is a semantic query language for databases and is able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.
+* Apache Fuseki
+    * The USGS National Hydrography SPARQL endpoint was created using Apache Fuseki.
+        * The GeoSparqlViz3 application can use any SPARQL endpoint, however this endpoint is available to every user by default.  
