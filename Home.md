@@ -8,7 +8,8 @@
 * Users can visualize the linked data that is returned from SPARQL queries.  
     * If Well-Known Text (WKT) data is returned from a SPARQL query, map layers will be created on a map.
     * Otherwise, the data that is returned from a query is displayed in tabular form.
-* Users can also create a graphical user interface
+* Users can also create graphical user interfaces by chaining SPARQL queries and embedding a special syntax in those queries. 
+    * More explanation and examples are available on other pages of this wiki.  
 
 ### Technologies Used
 * Ruby on Rails (version 4.2)
