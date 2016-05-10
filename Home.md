@@ -1,8 +1,11 @@
 
 ### GeoSparqlViz3 Overview
-GeoSparqlViz3 is a web application that allows users to visualize and analyze linked geo-spatial data.   
-Users can create SPARQL queries to query linked data from any SPARQL endpoint.  SPARQL endpoints contain RDF data that are stored in triplestores.  
-A subset of the USGS National Hydrography Dataset is available at 
+* GeoSparqlViz3 is a web application that allows users to visualize and analyze linked geo-spatial data.   
+* Users can create SPARQL queries to query linked data from any SPARQL endpoint.  
+    * SPARQL endpoints contain RDF data that are stored in triplestores.  
+        * A subset of the USGS National Hydrography Dataset is available at http://usgs-ybother.srv.mst.edu/fuseki/NHD/query
+        * A query interface for this endpoint is available at http://usgs-ybother.srv.mst.edu/fuseki/dataset.html
+
 
 ### Technologies Used
 * Ruby on Rails (version 4.2)
