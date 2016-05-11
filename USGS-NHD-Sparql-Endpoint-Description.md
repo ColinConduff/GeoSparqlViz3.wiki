@@ -1,3 +1,7 @@
+The GeoSparqlViz3 application can use any SPARQL Endpoint that is capable of returning data in the JSON format.  
+
+The USGS National Hydrography SPARQL Endpoint is available to every GeoSparqlViz3 user by default.
+
 The SPARQL Endpoint for the USGS National Hydrography Dataset is available at:  
     
     http://usgs-ybother.srv.mst.edu/fuseki/NHD/query  
