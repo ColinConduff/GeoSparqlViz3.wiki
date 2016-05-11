@@ -23,9 +23,3 @@
     * It provides an API for building rich web-based geographic applications.
 * SPARQL Protocol and RDF Query Language
     * SPARQL is a semantic query language for triplestore databases and is able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.
-* Apache Fuseki
-    * Fuseki is an HTTP interface to RDF data. It supports SPARQL for querying.
-    * The USGS National Hydrography SPARQL endpoint was created using Apache Fuseki.
-        * The USGS NHD sparql endpoint is available at http://usgs-ybother.srv.mst.edu/fuseki/NHD/query
-            * Provided to every user of GeoSparqlViz3 by default (the application can use any SPARQL endpoint though)
-        * A query interface for this endpoint is available at http://usgs-ybother.srv.mst.edu/fuseki/dataset.html
