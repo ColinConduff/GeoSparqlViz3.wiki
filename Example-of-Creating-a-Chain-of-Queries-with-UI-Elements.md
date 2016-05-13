@@ -14,10 +14,8 @@ This example can be found at http://usgs-ybother.srv.mst.edu/geosparql/visualize
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenshotsGeoSparqlViz/GetAllAttributesOfOneFeature.png|alt=/GetAllAttributesOfOneFeature]]
 ***    
     
-
-### Here is how the above visualizer was created
+## Here is how the above visualizer was created
     
-
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/BrowseSparqlQueries.png|alt=/BrowseSparqlQueries]]
 ***
 [[https://github.com/ColinConduff/GeoSparqlViz3/blob/master/ScreenShotsQueryCreation/NewSparqlQueryButton.png|alt=/NewSparqlQueryButton]]
