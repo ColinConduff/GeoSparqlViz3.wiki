@@ -23,3 +23,5 @@
     * It provides an API for building rich web-based geographic applications.
 * SPARQL Protocol and RDF Query Language
     * SPARQL is a semantic query language for triplestore databases and is able to retrieve and manipulate data stored in Resource Description Framework (RDF) format.
+* SPARQL Syntax Checking is done using the Sparql Gem
+    * http://www.rubydoc.info/github/ruby-rdf/sparql/frames
